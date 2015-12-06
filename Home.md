@@ -1,3 +1,3 @@
 Welcome to the bts-rankings wiki!
 
-Folder/File Structure
+[[Folder/File Structure|File-Structure]]
