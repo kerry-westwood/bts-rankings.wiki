@@ -15,9 +15,9 @@ to update competitor ratings based on relevant shoots, and should only be run on
 
 ## /explore
 Front end. Includes:
-Current ranking page
-Competitor Search & Profile Pages
-Meeting/Event/Shoot Search & Detail Pages
+* Current ranking page
+* Competitor Search & Profile Pages
+* Meeting/Event/Shoot Search & Detail Pages
 
 ## /query
 Front end interactive - 
