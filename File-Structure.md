@@ -11,7 +11,7 @@ their live rating based on their performance in that shoot. It DOES NOT commit t
 to the ranking system or update the rankings in any way.
 
 createranking.php - Publishes a new ranking. It must be run AFTER algorithm.php has been run
-to update competitor ratings based on relevant shoots, and should only be run once in order to produce a single weekly ranking.
+to update competitor ratings based on relevant shoots, and should only be run once in order to produce a single weekly/monthly/periodic ranking.
 
 ## /explore
 Front end. Includes:
